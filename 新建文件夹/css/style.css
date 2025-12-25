@@ -1,0 +1,79 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+@font-face{
+	font-family: '优设标题黑.ttf';
+	src: url(../font/优设标题黑.ttf);
+}
+body{
+	background: linear-gradient(#88D3A4,#ffffff)no-repeat;
+	background-size: 100% 1000px;
+	}
+.header{
+	display: flex;
+	align-items:center;
+	justify-content: space-between;
+	width: 90%;
+	margin: 28px auto;
+	padding: 10px 60px;
+	box-sizing: border-box;
+	border-radius: 9px;
+	background: rgba(255,255,255,0.6);
+	}
+.logo img{
+	height:70px;
+}
+.menu a{
+	margin-left: 70px;
+	text-decoration: none;
+	color: #333333;
+}
+.menu .active{
+	color: green;
+}
+.banner img{
+	display: block;
+	width: 90%;
+	height: 500px;
+	margin: auto;
+	border-radius: 9px;
+}
+/*number1*/
+.number1{
+	width: 1280px;
+	margin: 60px auto; 
+}
+.pageTitle{
+	text-align: center;
+	font-family: '优设标题黑.ttf';
+	margin-bottom: 37px;
+}
+.pageTitle h3{
+	font-size: 48px;
+	font-weight: 400;
+}
+.pageTitle p{
+	font-size: 24px;
+	color: #cccccc;
+}
+.number1-1{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.number1-1 img{
+	width: 620px;
+	height: 400px;
+	object-fit: cover;
+}
+.number1-1 div{
+	width: 600px;
+}
+.number1-1 div p{
+	color: #333333;
+	font-size: 16px;
+	line-height: 30px;
+	margin-bottom: 10px;
+	text-indent: 2em;
+}
